@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title"><title id="title">02 What I do. Build web applications using modern frontend and backend technologies. Develop mobile applications. Create capstone projects with practical and real-world functionality. Work on Arduino and IoT-based systems. Integrate APIs, databases, and system features into complete solutions.</title><style>
+text { font-family: Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif; }
+.n { font-family: 'Arial Narrow', 'Roboto Condensed', 'Liberation Sans Narrow', Arial, sans-serif; }
+@keyframes fade { from { opacity: 0; } }
+@keyframes up { from { opacity: 0; transform: translateY(14px); } }
+@keyframes rise { from { transform: translateY(110%); } }
+@keyframes draw { from { transform: scaleX(0); } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.draw { transform-box: fill-box; transform-origin: left center; }
+.sq { animation: pulse 2.4s ease-in-out infinite; }
+.cur { animation: blink 1s steps(1) infinite; }
+.lab { animation: up 0.9s cubic-bezier(.16, 1, .3, 1) 0.10s both; }
+.rule { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.20s both; }
+.wr0 { animation: up 1.0s cubic-bezier(.16, 1, .3, 1) 0.35s both; }
+.wl0 { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.45s both; }
+.wr1 { animation: up 1.0s cubic-bezier(.16, 1, .3, 1) 0.47s both; }
+.wl1 { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.57s both; }
+.wr2 { animation: up 1.0s cubic-bezier(.16, 1, .3, 1) 0.59s both; }
+.wl2 { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.69s both; }
+.wr3 { animation: up 1.0s cubic-bezier(.16, 1, .3, 1) 0.71s both; }
+.wl3 { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.81s both; }
+.wr4 { animation: up 1.0s cubic-bezier(.16, 1, .3, 1) 0.83s both; }
+.wl4 { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.93s both; }
+.mk { animation: walk 10s steps(1) 2s infinite; }
+@keyframes walk { 0% { transform: translateY(0px); } 20% { transform: translateY(50px); } 40% { transform: translateY(100px); } 60% { transform: translateY(150px); } 80% { transform: translateY(200px); } }
+.mkw { animation: fade 1.0s cubic-bezier(.16, 1, .3, 1) 1.40s both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style><rect width="1000" height="340" fill="#0c0c0c"/>
+<g class="lab"><rect class="sq" x="40" y="22" width="7" height="7" fill="#C6A66B"/><text class="n" x="56" y="30" font-size="13" fill="#C6A66B" letter-spacing="1.5">02</text><text x="81" y="30" font-size="13" font-weight="700" fill="#f2f2f0" letter-spacing="2.4">WHAT I DO</text></g><rect class="rule draw" x="40" y="44" width="920" height="1" fill="#f2f2f0"/>
+<g class="wr0"><text class="n" x="40" y="96" font-size="15" fill="#C6A66B" letter-spacing="1.5">01</text><text x="90" y="97" font-size="19" fill="#f2f2f0">Build web applications using modern frontend and backend technologies</text><rect class="wl0 draw" x="40" y="115" width="920" height="1" fill="#262626"/></g>
+<g class="wr1"><text class="n" x="40" y="146" font-size="15" fill="#C6A66B" letter-spacing="1.5">02</text><text x="90" y="147" font-size="19" fill="#f2f2f0">Develop mobile applications</text><rect class="wl1 draw" x="40" y="165" width="920" height="1" fill="#262626"/></g>
+<g class="wr2"><text class="n" x="40" y="196" font-size="15" fill="#C6A66B" letter-spacing="1.5">03</text><text x="90" y="197" font-size="19" fill="#f2f2f0">Create capstone projects with practical and real-world functionality</text><rect class="wl2 draw" x="40" y="215" width="920" height="1" fill="#262626"/></g>
+<g class="wr3"><text class="n" x="40" y="246" font-size="15" fill="#C6A66B" letter-spacing="1.5">04</text><text x="90" y="247" font-size="19" fill="#f2f2f0">Work on Arduino and IoT-based systems</text><rect class="wl3 draw" x="40" y="265" width="920" height="1" fill="#262626"/></g>
+<g class="wr4"><text class="n" x="40" y="296" font-size="15" fill="#C6A66B" letter-spacing="1.5">05</text><text x="90" y="297" font-size="19" fill="#f2f2f0">Integrate APIs, databases, and system features into complete solutions</text><rect class="wl4 draw" x="40" y="315" width="920" height="1" fill="#262626"/></g>
+<g class="mkw"><rect class="mk" x="28" y="86" width="3" height="14" fill="#C6A66B"/></g>
+</svg>

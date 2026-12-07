@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="262" viewBox="0 0 1000 262" role="img" aria-labelledby="title"><title id="title">03 Interests. Full-Stack Development, Mobile Development, Internet of Things, System Development, Real-World Applications.</title><style>
+text { font-family: Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif; }
+.n { font-family: 'Arial Narrow', 'Roboto Condensed', 'Liberation Sans Narrow', Arial, sans-serif; }
+@keyframes fade { from { opacity: 0; } }
+@keyframes up { from { opacity: 0; transform: translateY(14px); } }
+@keyframes rise { from { transform: translateY(110%); } }
+@keyframes draw { from { transform: scaleX(0); } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.draw { transform-box: fill-box; transform-origin: left center; }
+.sq { animation: pulse 2.4s ease-in-out infinite; }
+.cur { animation: blink 1s steps(1) infinite; }
+.lab { animation: up 0.9s cubic-bezier(.16, 1, .3, 1) 0.10s both; }
+.rule { animation: draw 1.2s cubic-bezier(.16, 1, .3, 1) 0.20s both; }
+.iw0 { animation: up 1.1s cubic-bezier(.16, 1, .3, 1) 0.35s both; }
+.io0 { animation: lit0 11.0s ease-in-out 2s infinite; }
+@keyframes lit0 { 0%, 0.0%, 24.0%, 100% { fill: rgba(242,242,240,0); stroke: #5a5a5a; } 2.0%, 18.0% { fill: #f2f2f0; stroke: #C6A66B; } }
+.iw1 { animation: up 1.1s cubic-bezier(.16, 1, .3, 1) 0.47s both; }
+.io1 { animation: lit1 11.0s ease-in-out 2s infinite; }
+@keyframes lit1 { 0%, 16.0%, 44.0%, 100% { fill: rgba(242,242,240,0); stroke: #5a5a5a; } 22.0%, 38.0% { fill: #f2f2f0; stroke: #C6A66B; } }
+.iw2 { animation: up 1.1s cubic-bezier(.16, 1, .3, 1) 0.59s both; }
+.io2 { animation: lit2 11.0s ease-in-out 2s infinite; }
+@keyframes lit2 { 0%, 36.0%, 64.0%, 100% { fill: rgba(242,242,240,0); stroke: #5a5a5a; } 42.0%, 58.0% { fill: #f2f2f0; stroke: #C6A66B; } }
+.iw3 { animation: up 1.1s cubic-bezier(.16, 1, .3, 1) 0.71s both; }
+.io3 { animation: lit3 11.0s ease-in-out 2s infinite; }
+@keyframes lit3 { 0%, 56.0%, 84.0%, 100% { fill: rgba(242,242,240,0); stroke: #5a5a5a; } 62.0%, 78.0% { fill: #f2f2f0; stroke: #C6A66B; } }
+.iw4 { animation: up 1.1s cubic-bezier(.16, 1, .3, 1) 0.83s both; }
+.io4 { animation: lit4 11.0s ease-in-out 2s infinite; }
+@keyframes lit4 { 0%, 76.0%, 100.0%, 100% { fill: rgba(242,242,240,0); stroke: #5a5a5a; } 82.0%, 98.0% { fill: #f2f2f0; stroke: #C6A66B; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style><rect width="1000" height="262" fill="#0c0c0c"/>
+<g class="lab"><rect class="sq" x="40" y="22" width="7" height="7" fill="#C6A66B"/><text class="n" x="56" y="30" font-size="13" fill="#C6A66B" letter-spacing="1.5">03</text><text x="81" y="30" font-size="13" font-weight="700" fill="#f2f2f0" letter-spacing="2.4">INTERESTS</text></g><rect class="rule draw" x="40" y="44" width="920" height="1" fill="#f2f2f0"/>
+<g class="iw0"><text class="io0" x="40.0" y="112" font-size="40" font-weight="700" fill="none" stroke="#5a5a5a" stroke-width="1.2">Full-Stack Development</text></g>
+<g class="iw1"><text class="io1" x="528.4" y="112" font-size="40" font-weight="700" fill="none" stroke="#5a5a5a" stroke-width="1.2">Mobile Development</text></g>
+<g class="iw2"><text class="io2" x="40.0" y="170" font-size="40" font-weight="700" fill="none" stroke="#5a5a5a" stroke-width="1.2">Internet of Things</text></g>
+<g class="iw3"><text class="io3" x="412.0" y="170" font-size="40" font-weight="700" fill="none" stroke="#5a5a5a" stroke-width="1.2">System Development</text></g>
+<g class="iw4"><text class="io4" x="40.0" y="228" font-size="40" font-weight="700" fill="none" stroke="#5a5a5a" stroke-width="1.2">Real-World Applications</text></g>
+</svg>
